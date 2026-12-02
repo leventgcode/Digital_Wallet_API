@@ -1,0 +1,6 @@
+@DigitalWalletAPI_HostAddress = http://localhost:5290
+
+GET {{DigitalWalletAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
