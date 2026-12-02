@@ -4,6 +4,22 @@ A secure, multi-user **Digital Wallet Backend API** built with **ASP.NET Core (.
 
 ---
 
+## Screenshots
+
+### 1. Swagger UI Overview & Schemas
+![Swagger Overview](screenshot/ss1.png)
+
+### 2. User Login & JWT Token Generation
+![JWT Login](screenshot/ss2.png)
+
+### 3. Atomic Wallet-to-Wallet Transfer
+![Wallet Transfer](screenshot/ss3.png)
+
+### 4. Transaction History
+![Transaction History](screenshot/ss4.png)
+
+---
+
 ## Key Features
 
 * **Authentication & Security:** Stateless authentication using **JWT (JSON Web Tokens)** with Bearer authorization and **BCrypt** password hashing.
@@ -88,22 +104,6 @@ DigitalWalletAPI/
 ├── Program.cs
 └── README.md
 ```
-
----
-
-## Screenshots
-
-### 1. Swagger UI Overview & Schemas
-![Swagger Overview](screenshot/ss1.png)
-
-### 2. User Login & JWT Token Generation
-![JWT Login](screenshot/ss2.png)
-
-### 3. Atomic Wallet-to-Wallet Transfer
-![Wallet Transfer](screenshot/ss3.png)
-
-### 4. Transaction History
-![Transaction History](screenshot/ss4.png)
 
 ---
 
